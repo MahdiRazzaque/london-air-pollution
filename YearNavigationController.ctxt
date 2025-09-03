@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=YearNavigationController
+comment0.text=\r\n\ Manages\ the\ year\ navigation\ controls,\ allowing\ the\ user\ to\ increment\ and\ decrement\ the\ displayed\ year.\r\n\ Updates\ the\ year\ label\ and\ interacts\ with\ the\ YearHandler\ to\ maintain\ the\ application's\ year\ state.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-20\r\n
+comment1.params=previousYearButton\ yearLabel\ nextYearButton
+comment1.target=YearNavigationController(javafx.scene.control.Button,\ javafx.scene.control.Label,\ javafx.scene.control.Button)
+comment1.text=\r\n\ Constructor\ for\ the\ YearNavigationController.\r\n\r\n\ @param\ previousYearButton\ The\ button\ to\ navigate\ to\ the\ previous\ year.\r\n\ @param\ yearLabel\ \ \ \ \ \ \ \ \ \ The\ label\ displaying\ the\ current\ year.\r\n\ @param\ nextYearButton\ \ \ \ \ The\ button\ to\ navigate\ to\ the\ next\ year.\r\n
+comment2.params=
+comment2.target=void\ initialise()
+comment2.text=\r\n\ Initialises\ the\ YearNavigationController.\r\n\ Gets\ the\ YearHandler\ instance\ and\ updates\ the\ year\ label\ with\ the\ current\ year.\r\n
+comment3.params=event
+comment3.target=void\ handlePreviousYearButton(javafx.event.ActionEvent)
+comment3.text=\r\n\ Handles\ the\ action\ when\ the\ previous\ year\ button\ is\ clicked.\r\n\r\n\ @param\ event\ The\ ActionEvent\ triggered\ by\ clicking\ the\ previous\ year\ button.\r\n
+comment4.params=event
+comment4.target=void\ handleNextYearButton(javafx.event.ActionEvent)
+comment4.text=\r\n\ Handles\ the\ action\ when\ the\ next\ year\ button\ is\ clicked.\r\n\r\n\ @param\ event\ The\ ActionEvent\ triggered\ by\ clicking\ the\ next\ year\ button.\r\n
+comment5.params=
+comment5.target=void\ updateYearLabel()
+comment5.text=\r\n\ Updates\ the\ year\ label\ with\ the\ current\ year\ from\ the\ YearHandler.\r\n
+comment6.params=
+comment6.target=void\ disableButtonsTemporarily()
+comment6.text=\r\n\ Temporarily\ disables\ the\ navigation\ buttons\ to\ prevent\ rapid\ year\ changes.\r\n
+comment7.params=
+comment7.target=void\ buttonPressed()
+comment7.text=\r\n\ Handles\ actions\ that\ should\ occur\ when\ a\ year\ button\ is\ pressed.\r\n\ Clears\ existing\ labels\ and\ temporarily\ disables\ the\ buttons.\r\n
+numComments=8

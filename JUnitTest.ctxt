@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=JUnitTest
+comment1.params=
+comment1.target=void\ xLowestBoundsForMap()
+comment1.text=\r\n\ JUnit\ test\ for\ various\ features.\r\n\r\n\ @author\ Ali\ Hussain\r\n\ @version\ 2025-03-19\r\n
+comment2.params=
+comment2.target=void\ xHighestBoundsForMap()
+comment3.params=
+comment3.target=void\ yLowestBoundsForMap()
+comment4.params=
+comment4.target=void\ yHighestBoundsForMap()
+comment5.params=pollutant\ year
+comment5.target=double\ calcAverage(java.lang.String,\ java.lang.String)
+comment6.params=
+comment6.target=void\ averageForNO2in2018()
+comment7.params=
+comment7.target=void\ averageForNO2in2019()
+comment8.params=
+comment8.target=void\ averageForNO2in2020()
+numComments=9

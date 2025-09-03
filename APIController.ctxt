@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=APIController
+comment0.text=\r\n\ Controller\ for\ handling\ API\ requests\ to\ fetch\ real-time\ air\ quality\ data.\r\n\ This\ class\ retrieves\ an\ API\ key\ from\ environment\ variables,\ constructs\ API\ requests,\r\n\ and\ parses\ the\ JSON\ response\ to\ display\ pollution\ data.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-19\r\n
+comment1.params=currentPollutionDataButton
+comment1.target=APIController(javafx.scene.control.Button)
+comment1.text=\r\n\ Constructor\ for\ the\ APIController.\r\n\ @param\ currentPollutionDataButton\ The\ button\ used\ to\ trigger\ fetching\ current\ pollution\ data,\ disabled\ if\ no\ API\ key.\r\n
+comment2.params=
+comment2.target=void\ initialise()
+comment2.text=\r\n\ Initialises\ the\ APIController.\r\n\ Retrieves\ the\ API\ key\ from\ the\ "WEATHER_API_KEY"\ environment\ variable.\r\n\ If\ the\ API\ key\ is\ missing,\ it\ displays\ an\ error\ alert\ and\ disables\ the\ currentPollutionDataButton.\r\n\ Constructs\ the\ API\ URL\ using\ the\ retrieved\ API\ key.\r\n
+comment3.params=
+comment3.target=void\ fetchAndDisplayPollutionData()
+comment3.text=\r\n\ Fetches\ and\ displays\ current\ pollution\ data\ from\ the\ WeatherAPI.\r\n\ Checks\ for\ the\ API\ key;\ if\ missing,\ disables\ the\ trigger\ button\ and\ shows\ an\ error.\r\n\ Sends\ an\ asynchronous\ request\ to\ the\ API\ and\ processes\ the\ response.\r\n\ Displays\ the\ fetched\ data\ or\ shows\ an\ error\ message\ if\ fetching\ fails.\r\n
+comment4.params=jsonResponse
+comment4.target=void\ parseAndDisplayData(java.lang.String)
+comment4.text=\r\n\ Parses\ the\ JSON\ response\ from\ the\ WeatherAPI\ and\ displays\ the\ pollution\ data.\r\n\ Extracts\ NO\u2082\ PM2.5,\ and\ PM10\ values\ and\ displays\ them\ in\ an\ alert\ dialog.\r\n\ Handles\ cases\ where\ the\ API\ returns\ an\ error\ or\ air\ quality\ data\ is\ missing.\r\n\r\n\ @param\ jsonResponse\ The\ JSON\ response\ string\ from\ the\ WeatherAPI.\r\n
+comment5.params=message
+comment5.target=void\ showErrorAlert(java.lang.String)
+comment5.text=\r\n\ Displays\ an\ error\ alert\ with\ the\ given\ message.\r\n\r\n\ @param\ message\ The\ error\ message\ to\ display\ in\ the\ alert.\r\n
+comment6.params=
+comment6.target=boolean\ checkAPIKey()
+comment6.text=\r\n\ Checks\ if\ the\ API\ key\ has\ been\ set.\r\n\r\n\ @return\ True\ if\ the\ API\ key\ is\ not\ null\ and\ not\ empty,\ false\ otherwise.\r\n
+numComments=7

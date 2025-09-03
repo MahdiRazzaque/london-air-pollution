@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=YearHandler
+comment0.text=\r\n\ Manages\ the\ currently\ selected\ year\ for\ the\ application.\r\n\ Uses\ a\ singleton\ pattern\ to\ ensure\ only\ one\ instance\ exists.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-20\r\n
+comment1.params=startYear
+comment1.target=YearHandler(int)
+comment1.text=\r\n\ Private\ constructor\ for\ the\ YearHandler\ singleton.\r\n\r\n\ @param\ startYear\ The\ initial\ year\ to\ set.\r\n
+comment2.params=
+comment2.target=YearHandler\ getInstance()
+comment2.text=\r\n\ Gets\ the\ singleton\ instance\ of\ the\ YearHandler.\r\n\ If\ an\ instance\ does\ not\ already\ exist,\ a\ new\ YearHandler\ is\ created.\r\n\r\n\ @return\ The\ YearHandler\ instance.\r\n
+comment3.params=
+comment3.target=void\ incrementYear()
+comment3.text=\r\n\ Increments\ the\ year\ if\ it\ is\ not\ already\ the\ maximum\ year\ (2023).\r\n
+comment4.params=
+comment4.target=void\ decrementYear()
+comment4.text=\r\n\ Decrements\ the\ year\ if\ it\ is\ not\ already\ the\ minimum\ year\ (2018).\r\n
+comment5.params=
+comment5.target=int\ getYear()
+comment5.text=\r\n\ Gets\ the\ currently\ selected\ year.\r\n\r\n\ @return\ The\ currently\ selected\ year.\r\n
+comment6.params=year
+comment6.target=void\ setYear(int)
+comment6.text=\r\n\ Sets\ the\ year,\ ensuring\ it\ is\ within\ the\ valid\ range\ (2018-2023).\r\n\ If\ the\ year\ is\ outside\ this\ range,\ it\ will\ default\ to\ 2020.\r\n\r\n\ @param\ year\ The\ year\ to\ set.\r\n
+numComments=7

@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=StandardDeviationGraph
+comment0.text=\r\n\ Creates\ a\ graph\ displaying\ the\ standard\ deviation\ of\ pollution\ levels\ over\ time.\r\n\ Extends\ the\ Graphs\ class\ and\ provides\ specific\ implementations\ for\ performing\ the\ calculation\r\n\ using\ a\ StandardDeviationCalculator.\r\n\r\n\ @author\ Mohammed\ Al-Amin\r\n\ @version\ 2025-03-23\r\n
+comment1.params=
+comment1.target=org.json.JSONObject\ performCalculation()
+comment1.text=\r\n\ Implements\ the\ abstract\ method\ to\ perform\ the\ calculation.\r\n\ Uses\ a\ StandardDeviationCalculator\ to\ perform\ the\ calculation\ and\ get\ the\ JSON\ data.\r\n\r\n\ @return\ A\ JSONObject\ containing\ data\ of\ the\ Standard\ Deviation.\r\n
+numComments=2

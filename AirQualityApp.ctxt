@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=AirQualityApp
+comment0.text=\r\n\ The\ main\ application\ class\ for\ the\ London\ Air\ Quality\ application.\r\n\ This\ class\ sets\ up\ the\ JavaFX\ stage\ and\ loads\ the\ initial\ FXML\ layout.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-19\r\n
+comment1.params=stage
+comment1.target=void\ start(javafx.stage.Stage)
+comment1.text=\r\n\ Starts\ the\ JavaFX\ application.\r\n\ This\ method\ sets\ up\ the\ scene,\ loads\ the\ FXML,\ applies\ stylesheets,\r\n\ and\ configures\ the\ stage.\ It\ handles\ potential\ errors\ during\ FXML\ loading.\r\n\ @param\ stage\ The\ primary\ stage\ for\ this\ application.\r\n\ @throws\ Exception\ If\ an\ error\ occurs\ during\ FXML\ loading\ or\ stage\ setup.\r\n
+numComments=2

@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Utils
+comment0.text=\r\n\ Provides\ utility\ methods\ for\ the\ application,\ such\ as\ rounding\ coordinates\ and\ mapping\ pollutants\ to\ directory\ paths.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-20\r\n
+comment1.params=number
+comment1.target=java.lang.Integer\ roundToNearest500(double)
+comment1.text=\r\n\ Rounds\ a\ number\ to\ the\ nearest\ 500.\r\n\r\n\ @param\ number\ The\ number\ to\ round.\r\n\ @return\ The\ number\ rounded\ to\ the\ nearest\ 500.\r\n
+comment2.params=pollutant\ year
+comment2.target=java.lang.String\ mapPollutantToDirectory(java.lang.String,\ java.lang.String)
+comment2.text=\r\n\ Maps\ a\ pollutant\ and\ year\ to\ the\ corresponding\ directory\ path.\r\n\r\n\ @param\ pollutant\ The\ pollutant\ (e.g.,\ "no2",\ "pm25",\ "pm10").\r\n\ @param\ year\ \ \ \ \ \ The\ year.\r\n\ @return\ The\ directory\ path\ for\ the\ given\ pollutant\ and\ year.\r\n
+comment3.params=pollutant\ year
+comment3.target=DataSet\ loadDataSet(java.lang.String,\ java.lang.String)
+comment3.text=\r\n\ Loads\ a\ DataSet\ for\ a\ given\ pollutant\ and\ year.\r\n\r\n\ @param\ pollutant\ The\ pollutant\ to\ load\ data\ for\ (e.g.,\ "no2").\r\n\ @param\ year\ \ \ \ \ \ The\ year\ to\ load\ data\ for.\r\n\ @return\ A\ DataSet\ object\ containing\ the\ loaded\ data,\ or\ null\ if\ the\ data\ set\ could\ not\ be\ loaded.\r\n
+numComments=4

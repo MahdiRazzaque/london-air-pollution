@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Copyright (c) 2015, 2019, Gluon and/or its affiliates.
+  All rights reserved. Use is subject to license terms.
+
+  This file is available and licensed under the following license:
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions
+  are met:
+
+  - Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  - Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the distribution.
+  - Neither the name of Oracle Corporation nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+-->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="800.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="MainViewController">
+    <children>
+        <MenuBar VBox.vgrow="NEVER">
+            <menus>
+                <Menu mnemonicParsing="false" text="File">
+                    <items>
+                        <MenuItem fx:id="quitMenuItem" mnemonicParsing="false" onAction="#handleQuitMenuItem" text="Quit" />
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Panels">
+                    <items>
+                        <MenuItem fx:id="welcomePanelMenuItem" mnemonicParsing="false" onAction="#handleWelcomePanelMenuItem" text="Welcome" />
+                        <MenuItem fx:id="mapPanelMenuItem" mnemonicParsing="false" onAction="#handleMapPanelMenuItem" text="Map" />
+                        <MenuItem fx:id="statisticsPanelMenuItem" mnemonicParsing="false" onAction="#handleStatisticsPanelMenuItem" text="Statistics" />
+                        <MenuItem fx:id="gridDataPanelMenuItem" mnemonicParsing="false" onAction="#handleGridDataPanelMenuItem" text="Grid Data " />
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Help">
+                    <items>
+                        <MenuItem fx:id="aboutMenuItem" mnemonicParsing="false" onAction="#handleAboutMenuItem" text="About" />
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+        <StackPane prefHeight="783.0" prefWidth="1280.0">
+            <children>
+                <Pane fx:id="welcomePanel" prefHeight="800.0" prefWidth="1280.0" styleClass="welcome-pane" visible="false">
+                    <children>
+                        <StackPane prefHeight="800.0" prefWidth="1280.0">
+                            <children>
+                                <VBox alignment="CENTER" spacing="20.0" styleClass="welcome-content">
+                                    <children>
+                                        <Label styleClass="welcome-title" text="London Air Quality Monitor" />
+
+                                        <VBox alignment="TOP_LEFT" spacing="10.0" styleClass="instructions-box">
+                                            <children>
+                                                <Label styleClass="instruction-heading" text="Getting Started:" />
+                                                <Label styleClass="instruction-item" text="1. Use the menu to switch between panels" />
+                                                <Label styleClass="instruction-item" text="2. Select pollutants using the buttons" />
+                                                <Label styleClass="instruction-item" text="3. Click the map to view pollution data" />
+                                                <Label styleClass="instruction-item" text="4. Use year buttons to navigate data" />
+                                                <Label styleClass="instruction-item" text="5. Apply custom filtering options to the London map" />
+                                                <Label styleClass="instruction-item" text="6. Explore statistics in Trends view" />
+                                                <Label styleClass="instruction-item" text="7. Use the grid data panel to view data about specific points" />
+                                            </children>
+                                        </VBox>
+
+                                        <VBox alignment="CENTER" spacing="5.0">
+                                            <children>
+                                                <HBox alignment="CENTER" spacing="5.0">
+                                                    <children>
+                                                        <Label styleClass="creator-text" text="Created by:" />
+                                                        <Label styleClass="creator-name" text="Ali |" />
+                                                        <Label styleClass="creator-name" text="Mahdi |" />
+                                                        <Label styleClass="creator-name" text="Mohammed |" />
+                                                        <Label styleClass="creator-name" text="Yasar" />
+                                                    </children>
+                                                </HBox>
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </StackPane>
+                    </children>
+                </Pane>
+                <Pane fx:id="mapPanel" prefHeight="451.0" prefWidth="761.0">
+                    <children>
+                        <SplitPane fx:id="splitPane" dividerPositions="0.1" prefHeight="777.0" prefWidth="1280.0" styleClass="fixed-split-pane">
+                            <items>
+                                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="828.0" prefWidth="125.0">
+                                    <children>
+                                        <VBox prefHeight="775.0" prefWidth="127.0">
+                                            <children>
+                                                <Button fx:id="no2Button" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleNo2Button" prefHeight="60.0" prefWidth="127.0" text="NO2">
+                                                    <font>
+                                                        <Font size="25.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button fx:id="pm25Button" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handlePm25Button" prefHeight="60.0" prefWidth="127.0" text="PM2.5">
+                                                    <font>
+                                                        <Font size="26.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button fx:id="pm10Button" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handlePm10Button" prefHeight="60.0" prefWidth="127.0" text="PM10">
+                                                    <font>
+                                                        <Font size="25.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button fx:id="currentPollutionDataButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleCurrentPollutionDataButton" prefHeight="60.0" prefWidth="127.0" text="Current pollution data" textAlignment="CENTER" wrapText="true">
+                                                    <font>
+                                                        <Font size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button fx:id="handleColourVisualButton" mnemonicParsing="false" onAction="#handleColourVisualButton" prefHeight="60.0" prefWidth="127.0" text="Colour-Coded Grid" />
+                                                <TextField fx:id="filterInput" />
+                                                <ComboBox fx:id="filterComboBox" prefHeight="51.0" prefWidth="174.0" promptText="Filter by" />
+                                                <Button fx:id="filterButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleFilterButton" prefHeight="60.0" prefWidth="127.0" text="Filter / Clear Filter" />
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </AnchorPane>
+                                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                                    <children>
+                                        <VBox prefHeight="775.0" prefWidth="1151.0">
+                                            <children>
+                                                <AnchorPane prefHeight="58.0" prefWidth="1151.0">
+                                                    <children>
+                                                        <HBox layoutX="437.0" layoutY="2.0" prefHeight="58.0" prefWidth="273.0">
+                                                            <children>
+                                                                <Button fx:id="previousYearButton" mnemonicParsing="false" onAction="#handlePreviousYearButton" prefHeight="58.0" prefWidth="57.0" text="&lt;" />
+                                                                <Label fx:id="yearLabel" alignment="CENTER" contentDisplay="CENTER" prefHeight="58.0" prefWidth="164.0" text="Year">
+                                                                    <HBox.margin>
+                                                                        <Insets />
+                                                                    </HBox.margin>
+                                                                    <font>
+                                                                        <Font size="30.0" />
+                                                                    </font>
+                                                                </Label>
+                                                                <Button fx:id="nextYearButton" mnemonicParsing="false" onAction="#handleNextYearButton" prefHeight="60.0" prefWidth="59.0" text="&gt;" />
+                                                            </children>
+                                                        </HBox>
+                                                        <Label fx:id="progressLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="29.0" layoutY="6.0" prefHeight="46.0" prefWidth="354.0" text="Loading in progress..." visible="false">
+                                                            <font>
+                                                                <Font size="30.0" />
+                                                            </font>
+                                                        </Label>
+                                                    </children>
+                                                </AnchorPane>
+                                                <AnchorPane prefHeight="200.0" prefWidth="200.0">
+                                                    <children>
+                                                        <StackPane fx:id="mapStackPane" prefHeight="711.0" prefWidth="1153.0">
+                                                            <children>
+                                                                <ImageView fx:id="mapView" fitHeight="630.0" fitWidth="1024.0" onMouseClicked="#handleMousePosition" pickOnBounds="true" preserveRatio="true">
+                                                                    <image>
+                                                                        <Image url="@images/London.png" />
+                                                                    </image>
+                                                                </ImageView>
+                                                                <Pane fx:id="labelPane" />
+                                                                <Canvas fx:id="gridDesign" height="630.0" visible="false" width="1024.0" />
+                                                            </children>
+                                                        </StackPane>
+                                                    </children>
+                                                </AnchorPane>
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </AnchorPane>
+                            </items>
+                        </SplitPane>
+                    </children>
+                </Pane>
+                <Pane fx:id="statisticsPanel" prefHeight="200.0" prefWidth="200.0" visible="false">
+                    <children>
+                        <SplitPane dividerPositions="0.2" prefHeight="778.0" prefWidth="1279.0" styleClass="fixed-split-pane">
+                            <items>
+                                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="776.0" prefWidth="186.0">
+                                    <children>
+                                        <VBox prefHeight="778.0" prefWidth="257.0">
+                                            <children>
+                                                <Label prefHeight="36.0" prefWidth="253.0" />
+                                                <Button fx:id="highestPollutionButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleHighestPollutionButton" prefHeight="70.0" prefWidth="127.0" text="Highest&#10;Pollution" textAlignment="CENTER">
+                                                    <font>
+                                                        <Font size="19.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button fx:id="averageButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleAverageButton" prefHeight="60.0" prefWidth="127.0" text="Average">
+                                                    <font>
+                                                        <Font size="25.0" />
+                                                    </font>
+                                                </Button>
+                                                <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="54.0" prefWidth="252.0" text="Options:" />
+                                                <HBox prefHeight="100.0" prefWidth="200.0">
+                                                    <children>
+                                                        <ComboBox fx:id="statisticsPollutantComboBox" prefHeight="51.0" prefWidth="174.0" promptText="Select a Pollutant" />
+                                                        <ComboBox fx:id="statisticsYearComboBox" prefHeight="50.0" prefWidth="177.0" promptText="Select a Year" />
+                                                    </children>
+                                                </HBox>
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </AnchorPane>
+                                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                                    <children>
+                                        <SplitPane dividerPositions="0.2" orientation="VERTICAL" prefHeight="774.0" prefWidth="1021.0">
+                                            <items>
+                                                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="70.0" prefWidth="157.0">
+                                                    <children>
+                                          <Label layoutX="335.0" layoutY="14.0" text="Statistics Panel">
+                                             <font>
+                                                <Font size="37.0" />
+                                             </font>
+                                          </Label>
+                                                        <ComboBox fx:id="statisticsTrendComboBox" layoutX="490.0" layoutY="86.0" prefHeight="51.0" prefWidth="174.0" promptText="Select a Trend" />
+                                                        <Button fx:id="trendButton" layoutX="274.0" layoutY="85.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleTrendButton" prefHeight="51.0" prefWidth="174.0" text="Trend">
+                                                            <font>
+                                                                <Font size="25.0" />
+                                                            </font>
+                                                        </Button>
+                                                    </children>
+                                                </AnchorPane>
+                                                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="267.0" prefWidth="1019.0">
+                                                    <children>
+                                                        <LineChart fx:id="graphOfAverageTrend" maxHeight="-Infinity" minHeight="618.0" minWidth="768.0" prefHeight="618.0" prefWidth="1022.0" title="Pollutants Trend">
+                                                            <xAxis>
+                                                                <CategoryAxis label="Year" fx:id="x" />
+                                                            </xAxis>
+                                                            <yAxis>
+                                                                <NumberAxis fx:id="y" label="Pollutants Data" side="LEFT" />
+                                                            </yAxis>
+                                                        </LineChart>
+                                                        <LineChart fx:id="graphOfSdTrend" prefHeight="620.0" prefWidth="1022.0" title="Trend Of Standard Deviation Over the Years">
+                                                            <xAxis>
+                                                                <CategoryAxis fx:id="sdYearAxis" label="Years" side="BOTTOM" />
+                                                            </xAxis>
+                                                            <yAxis>
+                                                                <NumberAxis fx:id="sdAxisY" label="Standard Deviation of pollutants" side="LEFT" />
+                                                            </yAxis>
+                                                        </LineChart>
+                                                    </children>
+                                                </AnchorPane>
+                                            </items>
+                                        </SplitPane>
+                                    </children>
+                                </AnchorPane>
+                            </items>
+                        </SplitPane>
+                    </children>
+                </Pane>
+                <Pane fx:id="gridDataPanel" prefHeight="800.0" prefWidth="1280.0" styleClass="griddata-pane" visible="false">
+                    <children>
+                        <StackPane prefHeight="800.0" prefWidth="1280.0">
+                            <children>
+                                <VBox alignment="CENTER" spacing="20.0" styleClass="griddata-content">
+                                    <children>
+                                        <Label styleClass="griddata-title" text="Grid Data Search" />
+
+                                        <VBox alignment="CENTER" spacing="15.0" styleClass="search-form">
+                                            <children>
+                                                <HBox alignment="CENTER" spacing="10.0">
+                                                    <children>
+                                                        <Label styleClass="form-label" text="Pollutant:" />
+                                                        <ComboBox fx:id="pollutantComboBox" prefWidth="200.0" />
+                                                    </children>
+                                                </HBox>
+                                                <HBox alignment="CENTER" spacing="10.0">
+                                                    <children>
+                                                        <Label styleClass="form-label" text="Year:" />
+                                                        <ComboBox fx:id="yearComboBox" prefWidth="200.0" />
+                                                    </children>
+                                                </HBox>
+                                                <HBox alignment="CENTER" spacing="10.0">
+                                                    <children>
+                                                    </children>
+                                                </HBox>
+                                                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                                    <children>
+                                                        <Label styleClass="form-label" text="X Coordinate:" />
+                                                        <TextField prefWidth="150.0" fx:id="xCoordinateField" />
+                                                        <Label styleClass="form-label" text="Y Coordinate:" HBox.hgrow="NEVER" />
+                                                        <TextField fx:id="yCoordinateField" prefWidth="150.0" />
+                                                    </children>
+                                                </HBox>
+                                                <Button fx:id="searchButton" onAction="#handleGridDataSearch" styleClass="search-button" text="Search" />
+                                                <HBox alignment="CENTER" spacing="10.0">
+                                                    <CheckBox fx:id="compareCheckBox" text="Compare with another year" />
+                                                    <ComboBox fx:id="comparisonYearComboBox" managed="false" prefWidth="200.0" promptText="Select comparison year" visible="false" />
+                                                </HBox>
+                                            </children>
+                                        </VBox>
+                                        <VBox alignment="TOP_LEFT" spacing="10.0" styleClass="results-box">
+                                            <children>
+                                                <Label styleClass="results-heading" text="Search Results:" />
+                                                <Label fx:id="resultsLabel" styleClass="results-text" wrapText="true" />
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </StackPane>
+                    </children>
+                </Pane>
+            </children>
+        </StackPane>
+    </children>
+</VBox>

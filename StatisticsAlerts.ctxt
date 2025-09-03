@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=StatisticsAlerts
+comment0.text=\r\n\ Alerts\ used\ for\ application.\ Specific\ alerts\ for\ certain\ scenarios\r\n<<<<<<<\ Updated\ upstream\r\n\r\n\ @author\ Mohammed\ Al-Amin\r\n\ @version\ 2025-03-23\r\n\=\=\=\=\=\=\=\r\n\ @author\ Mohammed\ Al-Amin\r\n>>>>>>>\ Stashed\ changes\r\n
+comment1.params=
+comment1.target=void\ displayError()
+comment1.text=\r\n\ Displays\ error\ when\ pollutant\ isn't\ selected\r\n
+comment2.params=highest_X_Y
+comment2.target=void\ displayHighest(java.util.HashMap)
+comment2.text=\r\n\ Displays\ information\ alert\ for\ highest\ value,\ x\ and\ y\ values\r\n\r\n\ @param\ highest_X_Y\ the\ hashmap\ that\ has\ the\ highest\ and\ x\ and\ y\ values\r\n
+comment3.params=average
+comment3.target=void\ displayAverage(java.lang.Double)
+comment3.text=\r\n\r\n\ Displays\ the\ information\ alert\ for\ average\ calculated\r\n\ @param\ average\ the\ average\ calculated\ from\ dataset\r\n
+comment4.params=
+comment4.target=void\ displayTrendError()
+comment4.text=\r\n\ Display\ error\ alert\ when\ a\ trend\ isn't\ selected\r\n
+numComments=5

@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=colourVisualController
+comment0.text=\r\nFunctionality\ for\ colour-coded\ grid\ button,\r\n\ Allows\ grid\ to\ be\ toggled\ on\ and\ off\r\n\r\n\ @author\ Yasar\ Alam\r\n\ @version\ 2025-03-20\r\n
+comment1.params=mapStackPane\ mapView
+comment1.target=colourVisualController(javafx.scene.layout.StackPane,\ javafx.scene.image.ImageView)
+comment1.text=\r\nconstructor\ for\ colourVisualController\r\n\ @param\ mapStackPane\ the\ stack\ pane\ the\ grid\ is\ overlaid\ on\r\n\ @param\ mapView\ the\ map\ the\ grid\ is\ overlaid\ on\r\n
+comment2.params=
+comment2.target=void\ toggleGridVisibility()
+comment2.text=\r\n\ Toggles\ the\ visibility\ of\ the\ color-coded\ grid\ overlay.\r\n\ If\ the\ grid\ is\ not\ yet\ created,\ it\ initialises\ the\ grid\ and\ adjusts\ its\ size\r\n\ based\ on\ the\ dimensions\ of\ the\ map\ image.\r\n
+comment3.params=
+comment3.target=GridHandler\ getGridHandler()
+comment3.text=\r\n\ Getter\ for\ the\ gridHandler.\r\n\r\n\ @return\ the\ current\ GridHandler\ instance\r\n
+numComments=4

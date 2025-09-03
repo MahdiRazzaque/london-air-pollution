@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=StandardDeviationCalculator
+comment0.text=\r\n\ Calculates\ the\ standard\ deviation\ of\ pollution\ levels\ for\ a\ given\ set\ of\ values.\r\n\ Extends\ the\ BaseCalculator\ class\ and\ provides\ specific\ implementations\ for\ retrieving\ the\ calculation\ name\r\n\ and\ performing\ the\ standard\ deviation\ calculation.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-23\r\n
+comment1.params=
+comment1.target=java.lang.String\ getCalculationName()
+comment1.text=\r\n\ Gets\ the\ name\ of\ this\ calculation.\r\n\r\n\ @return\ The\ name\ "standard_deviation".\r\n
+comment2.params=values\ year
+comment2.target=java.lang.String\ performCalculation(java.util.List,\ int)
+comment2.text=\r\n\ Performs\ the\ standard\ deviation\ calculation\ on\ a\ list\ of\ values.\r\n\r\n\ @param\ values\ The\ list\ of\ values\ to\ calculate\ the\ standard\ deviation\ from.\r\n\ @param\ year\ \ \ The\ year\ for\ which\ the\ calculation\ is\ being\ performed.\r\n\ @return\ A\ string\ representing\ the\ standard\ deviation\ formatted\ to\ two\ decimal\ places,\ or\ null\ if\ there\ is\ not\ enough\ valid\ data.\r\n
+numComments=3

@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=BaseController
+comment0.text=\r\n\ Base\ controller\ that\ provides\ common\ functionality\ for\ all\ controllers.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-19\r\n
+comment1.params=mainViewController
+comment1.target=void\ setMainViewController(MainViewController)
+comment1.text=\r\n\ Sets\ the\ main\ view\ controller.\r\n\r\n\ @param\ mainViewController\ The\ main\ view\ controller\ instance.\r\n
+comment2.params=
+comment2.target=void\ initialise()
+comment3.params=labelPane
+comment3.target=void\ clearLabels(javafx.scene.layout.Pane)
+comment3.text=\r\n\ Utility\ method\ to\ clear\ any\ labels\ from\ a\ pane.\r\n
+numComments=4

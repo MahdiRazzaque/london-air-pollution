@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=CoordinateHandler
+comment0.text=\r\n\ Handles\ mouse\ event\ coordinates\ and\ converts\ them\ to\ the\ application's\ coordinate\ system.\r\n\r\n\ @author\ \ Ali\ Hussain\r\n\ @version\ 2025-03-19\r\n
+comment1.params=
+comment1.target=CoordinateHandler()
+comment1.text=\r\n\ Constructor\ for\ the\ CoordinateHandler.\r\n\ Initialises\ xCoord\ and\ yCoord\ to\ 0.\r\n
+comment2.params=
+comment2.target=CoordinateHandler\ getInstance()
+comment3.params=event
+comment3.target=void\ processCoordinates(javafx.scene.input.MouseEvent)
+comment3.text=\r\n\ Processes\ the\ raw\ mouse\ event\ coordinates\ and\ converts\ them\r\n\ to\ the\ application's\ coordinate\ system.\r\n\ The\ formulas\ convert\ the\ JavaFX\ coordinates\ from\ the\ map\ image\r\n\ to\ the\ corresponding\ Easting\ and\ Northing\ coordinates.\r\n\r\n\ @param\ event\ The\ MouseEvent\ containing\ the\ raw\ X\ and\ Y\ coordinates.\r\n
+comment4.params=x
+comment4.target=double\ convertX(double)
+comment4.text=\r\n\ Constructor\ for\ converting\ x\ to\ an\ appropriate\ value.\r\n\r\n\ @param\ x\ \ \ The\ x\ value\ for\ the\ image\ view\r\n\ @return\ converted\ value\r\n
+comment5.params=y
+comment5.target=double\ convertY(double)
+comment5.text=\r\n\ Constructor\ for\ converting\ y\ to\ an\ appropriate\ value.\r\n\r\n\ @param\ y\ \ \ The\ y\ value\ for\ the\ image\ view\r\n\ @return\ converted\ value\r\n
+comment6.params=
+comment6.target=double\ returnX()
+comment6.text=\r\n\ Returns\ the\ processed\ X-coordinate.\r\n\r\n\ @return\ The\ calculated\ X-coordinate.\r\n
+comment7.params=
+comment7.target=double\ returnY()
+comment7.text=\r\n\ Returns\ the\ processed\ Y-coordinate.\r\n\r\n\ @return\ The\ calculated\ Y-coordinate.\r\n
+comment8.params=x\ y
+comment8.target=boolean\ isWithinRange(int,\ int)
+comment8.text=\r\n\ Takes\ an\ x,\ y\ coordinates\ and\ checks\ if\ they\ are\ within\r\n\ the\ range\ of\ the\ map\ image\r\n\r\n\ @param\ x\ The\ x\ coordinate\ to\ check\r\n\ @param\ y\ The\ y\ coordinate\ to\ check\r\n\ @return\ true\ if\ within\ the\ map\ image,\ false\ if\ not\r\n
+numComments=9

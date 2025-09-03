@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=MapInteractionController
+comment0.text=\r\n\ Handles\ user\ interactions\ with\ the\ map\ view,\ processing\ mouse\ clicks\ to\ display\r\n\ air\ quality\ data\ at\ specific\ coordinates.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-20\r\n
+comment1.params=mapView\ labelPane
+comment1.target=MapInteractionController(javafx.scene.image.ImageView,\ javafx.scene.layout.Pane)
+comment1.text=\r\n\ Constructor\ for\ the\ MapInteractionController.\r\n\r\n\ @param\ mapView\ \ \ The\ ImageView\ displaying\ the\ London\ map.\r\n\ @param\ labelPane\ The\ Pane\ used\ to\ display\ labels\ and\ indicators\ on\ the\ map.\r\n
+comment2.params=
+comment2.target=void\ initialise()
+comment2.text=\r\n\ Initialises\ the\ MapInteractionController.\r\n\ Creates\ instances\ of\ CoordinateHandler\ and\ gets\ the\ FileHandler\ instance.\r\n\ Configures\ the\ label\ pane\ to\ be\ mouse\ transparent,\ allowing\ mouse\ events\ to\ pass\ through\ to\ the\ map.\r\n
+comment3.params=event
+comment3.target=void\ handleMousePosition(javafx.scene.input.MouseEvent)
+comment3.text=\r\n\ Handles\ mouse\ clicks\ on\ the\ map.\r\n\ Converts\ the\ mouse\ event\ coordinates\ to\ map\ coordinates,\ retrieves\ air\ quality\ data\r\n\ for\ the\ clicked\ location,\ and\ displays\ the\ data\ on\ the\ map.\r\n\r\n\ @param\ event\ The\ MouseEvent\ generated\ by\ the\ mouse\ click.\r\n
+comment4.params=
+comment4.target=void\ removeAllLabels()
+comment4.text=\r\n\ Removes\ all\ labels\ and\ indicators\ from\ the\ map.\r\n\ This\ is\ typically\ called\ to\ clear\ previous\ data\ displays.\r\n
+numComments=5

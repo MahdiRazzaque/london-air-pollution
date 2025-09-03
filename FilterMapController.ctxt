@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=FilterMapController
+comment0.text=\r\n\ Handles\ the\ map\ filter\ challenge\ task.\r\n\ Allows\ users\ to\ filter\ the\ map\ by\ pollutant/value.\r\n\r\n\ @author\ Ali\ Hussain\r\n\ @version\ 2025-03-20\r\n
+comment1.params=gridDesign\ comboBox
+comment1.target=FilterMapController(javafx.scene.canvas.Canvas,\ javafx.scene.control.ComboBox)
+comment1.text=\r\n\ Constructor\ for\ the\ MapInteractionController.\r\n\r\n\ @param\ gridDesign\ \ The\ canvas\ used\ to\ draw\ the\ filter\ on\ top.\r\n
+comment2.params=option\ txtNum
+comment2.target=void\ optionDecider(java.lang.String,\ java.lang.String)
+comment2.text=\r\n\ Constructor\ for\ the\ MapInteractionController.\r\n\r\n\ @param\ option\ \ \ The\ option\ the\ user\ selected\ (from\ the\ high/low\ button)\r\n\ @param\ txtNum\ The\ number\ the\ user\ has\ input\ from\ the\ text\ box.\r\n
+comment3.params=
+comment3.target=void\ drawFilter()
+comment3.text=\r\n\ Constructor\ for\ the\ drawing\ the\ filter.\r\n\r\n
+comment4.params=
+comment4.target=void\ displayError()
+comment5.params=
+comment5.target=void\ displayNumError()
+comment6.params=
+comment6.target=void\ displayLoadedMessage()
+comment7.params=
+comment7.target=void\ displayComboBoxError()
+numComments=8

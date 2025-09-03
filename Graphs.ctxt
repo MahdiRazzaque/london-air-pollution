@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=Graphs
+comment0.text=\r\n\ Abstract\ base\ class\ for\ creating\ graphs\ of\ pollution\ data.\r\n\ Provides\ common\ functionality\ for\ loading\ data\ and\ creating\ series\ for\ a\ line\ chart.\r\n\ Subclasses\ must\ implement\ the\ performCalculation\ method\ to\ specify\ the\ data\ to\ be\ graphed.\r\n\r\n\ \ @author\ Mohammed\ Al-Amin\r\n\ @version\ 2025-03-23\r\n
+comment1.params=
+comment1.target=org.json.JSONObject\ performCalculation()
+comment2.params=
+comment2.target=javafx.concurrent.Task\ getDataTask()
+comment2.text=\r\n\ Creates\ a\ Task\ to\ fetch\ the\ graph\ data.\r\n\ The\ task\ calculates\ and\ caches\ the\ data\ if\ it\ is\ not\ already\ present.\r\n\r\n\ Created\ by\ Mahdi\ Razzaque\r\n\r\n\ @return\ A\ Task\ that\ will\ return\ a\ JSONObject\ containing\ the\ data\ for\ the\ graph.\r\n
+comment3.params=
+comment3.target=org.json.JSONObject\ call()
+comment4.params=graphOfTrend
+comment4.target=void\ makeGraph(javafx.scene.chart.LineChart)
+comment4.text=\r\n\ Populates\ the\ provided\ LineChart\ with\ data.\r\n\ Clears\ any\ existing\ data\ from\ the\ chart,\ creates\ the\ data\ series\ for\ each\ pollutant,\r\n\ and\ adds\ the\ data\ to\ the\ chart.\r\n\r\n\ @param\ graphOfTrend\ The\ LineChart\ to\ populate\ with\ data.\r\n
+comment5.params=series
+comment5.target=java.util.HashMap\ createSeries(java.util.HashMap)
+comment5.text=\r\n\ Creates\ the\ data\ series\ for\ each\ pollutant.\r\n\ Initialises\ a\ XYChart.Series\ for\ no2,\ pm25,\ and\ ppm10,\ before\ adding\ each\ of\ these\ to\ series\r\n\ @param\ series\r\n\ @return\ the\ newly\ created\ series\r\n
+comment6.params=no2Series
+comment6.target=void\ addNo2Data(javafx.scene.chart.XYChart.Series)
+comment6.text=\r\n\ Adds\ NO2\ data\ to\ the\ provided\ series.\r\n\ Retrieves\ the\ NO2\ data\ from\ the\ JSON\ and\ adds\ it\ to\ the\ XYChart.Series\ for\ each\ year.\r\n\r\n\ @param\ no2Series\ The\ XYChart.Series\ to\ add\ the\ NO2\ data\ to.\r\n
+comment7.params=pm25Series
+comment7.target=void\ addPm25Data(javafx.scene.chart.XYChart.Series)
+comment7.text=\r\n\ Adds\ PM25\ data\ to\ the\ provided\ series.\r\n\ Retrieves\ the\ PM25\ data\ from\ the\ JSON\ and\ adds\ it\ to\ the\ XYChart.Series\ for\ each\ year.\r\n\r\n\ @param\ pm25Series\ The\ XYChart.Series\ to\ add\ the\ PM25\ data\ to.\r\n
+comment8.params=ppm10Series
+comment8.target=void\ addPpm10Data(javafx.scene.chart.XYChart.Series)
+comment8.text=\r\n\ Adds\ PPM10\ data\ to\ the\ provided\ series.\r\n\ Retrieves\ the\ PPM10\ data\ from\ the\ JSON\ and\ adds\ it\ to\ the\ XYChart.Series\ for\ each\ year.\r\n\r\n\ @param\ ppm10Series\ The\ XYChart.Series\ to\ add\ the\ PPM10\ data\ to.\r\n
+numComments=9

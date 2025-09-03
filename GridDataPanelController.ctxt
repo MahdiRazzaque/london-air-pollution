@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=GridDataPanelController
+comment0.text=\r\n\ Controls\ the\ grid\ data\ panel,\ allowing\ users\ to\ search\ for\ pollution\ data\ by\ pollutant,\ year,\ and\ coordinates.\r\n\ Supports\ comparing\ data\ between\ two\ different\ years.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-19\r\n
+comment1.params=pollutantComboBox\ yearComboBox\ xCoordinateField\ yCoordinateField\ resultsLabel\ compareCheckBox\ comparisonYearComboBox
+comment1.target=GridDataPanelController(javafx.scene.control.ComboBox,\ javafx.scene.control.ComboBox,\ javafx.scene.control.TextField,\ javafx.scene.control.TextField,\ javafx.scene.control.Label,\ javafx.scene.control.CheckBox,\ javafx.scene.control.ComboBox)
+comment1.text=\r\n\ Constructor\ for\ the\ GridDataPanelController.\r\n\ Initialises\ the\ UI\ components\ used\ for\ data\ searching\ and\ comparison.\r\n\r\n\ @param\ pollutantComboBox\ \ \ \ \ \ The\ ComboBox\ for\ selecting\ the\ pollutant.\r\n\ @param\ yearComboBox\ \ \ \ \ \ \ \ \ \ \ The\ ComboBox\ for\ selecting\ the\ year.\r\n\ @param\ xCoordinateField\ \ \ \ \ \ \ The\ TextField\ for\ entering\ the\ X\ coordinate.\r\n\ @param\ yCoordinateField\ \ \ \ \ \ \ The\ TextField\ for\ entering\ the\ Y\ coordinate.\r\n\ @param\ resultsLabel\ \ \ \ \ \ \ \ \ \ \ The\ Label\ for\ displaying\ the\ search\ results.\r\n\ @param\ compareCheckBox\ \ \ \ \ \ \ \ The\ CheckBox\ to\ enable\ comparison\ with\ another\ year.\r\n\ @param\ comparisonYearComboBox\ The\ ComboBox\ for\ selecting\ the\ comparison\ year.\r\n
+comment2.params=
+comment2.target=void\ initialise()
+comment2.text=\r\n\ Initialises\ the\ GridDataPanelController.\r\n\ Populates\ the\ pollutant\ and\ year\ combo\ boxes\ with\ available\ options.\r\n\ Sets\ the\ default\ values\ for\ the\ pollutant\ and\ year\ combo\ boxes.\r\n\ Binds\ the\ visibility\ of\ the\ comparison\ year\ combo\ box\ to\ the\ state\ of\ the\ compare\ check\ box.\r\n\ Initialises\ the\ DataLoader\ instance.\r\n
+comment3.params=event
+comment3.target=void\ handleGridDataSearch(javafx.event.ActionEvent)
+comment3.text=\r\n\ Handles\ the\ grid\ data\ search\ action.\r\n\ Retrieves\ the\ search\ parameters\ from\ the\ UI,\ validates\ them,\ and\ performs\ the\ data\ search.\r\n\ Displays\ the\ results\ in\ the\ results\ label.\r\n\r\n\ @param\ event\ The\ action\ event\ triggered\ by\ the\ search\ button.\r\n
+comment4.params=dataset\ x\ y
+comment4.target=DataPoint\ findDataPoint(DataSet,\ int,\ int)
+comment4.text=\r\n\ Finds\ a\ data\ point\ in\ the\ given\ dataset\ that\ matches\ the\ specified\ coordinates.\r\n\r\n\ @param\ dataset\ The\ dataset\ to\ search\ within.\r\n\ @param\ x\ \ \ \ \ \ \ The\ X\ coordinate\ to\ search\ for.\r\n\ @param\ y\ \ \ \ \ \ \ The\ Y\ coordinate\ to\ search\ for.\r\n\ @return\ The\ DataPoint\ object\ if\ found,\ otherwise\ null.\r\n
+numComments=5

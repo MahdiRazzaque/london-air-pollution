@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=BaseCalculator
+comment0.text=\r\n\ Provides\ a\ base\ class\ for\ performing\ calculations\ on\ air\ pollution\ data.\r\n\ Defines\ common\ data\ structures\ and\ methods\ for\ loading\ data,\ creating\ JSON\ results,\r\n\ and\ iterating\ through\ pollutants\ and\ years.\ Abstract\ methods\ are\ defined\ for\ calculation\ name\ and\ calculation\ implementation.\r\n\r\n\ @author\ Mahdi\ Razzaque\r\n\ @version\ 2025-03-23\r\n
+comment1.params=
+comment1.target=org.json.JSONObject\ calculate()
+comment1.text=\r\n\ Calculates\ the\ results\ for\ each\ pollutant\ and\ year.\r\n\r\n\ @return\ A\ JSONObject\ containing\ the\ calculation\ results,\ keyed\ by\ pollutant\ and\ year.\r\n
+comment2.params=
+comment2.target=org.json.JSONObject\ createBaseJson()
+comment2.text=\r\n\ Creates\ the\ base\ JSON\ object\ with\ the\ calculation\ name.\r\n\r\n\ @return\ A\ JSONObject\ containing\ the\ calculation\ name.\r\n
+comment3.params=pollutant\ year
+comment3.target=java.util.List\ loadValues(java.lang.String,\ int)
+comment3.text=\r\n\ Loads\ the\ data\ values\ for\ a\ given\ pollutant\ and\ year.\r\n\r\n\ @param\ pollutant\ The\ pollutant\ to\ load\ data\ for\ (e.g.,\ "no2").\r\n\ @param\ year\ The\ year\ to\ load\ data\ for.\r\n\ @return\ A\ list\ of\ Double\ values\ representing\ the\ pollution\ data,\ or\ null\ if\ the\ data\ set\ could\ not\ be\ loaded.\r\n
+comment4.params=
+comment4.target=java.lang.String\ getCalculationName()
+comment5.params=values\ year
+comment5.target=java.lang.String\ performCalculation(java.util.List,\ int)
+numComments=6
